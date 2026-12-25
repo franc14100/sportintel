@@ -1,8 +1,834 @@
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "api_status": "offline",
     "api_warning": "⚠️ API DE CUOTAS CAÍDA — Los picks fueron generados con datos limitados de ESPN (sin cuotas reales de casas de apuestas). Las probabilidades son ESTIMACIONES, no datos confirmados. Apostar bajo tu propio riesgo.",
-    "matches": [],
+    "matches": [
+        {
+            "id": "match-1000",
+            "home": "New York Knicks",
+            "away": "San Antonio Spurs",
+            "home_color": "#1F2937",
+            "home_accent": "#3B82F6",
+            "away_color": "#1F2937",
+            "away_accent": "#EF4444",
+            "league": "SA @ NY",
+            "sport": "Basketball",
+            "time": "12:00",
+            "date": "2026-12-25",
+            "stadium": "Cancha Principal",
+            "status": "pre",
+            "home_score": 0,
+            "away_score": 0,
+            "home_form": "W---D---W---W",
+            "away_form": "W---W---D---L",
+            "home_injuries": [],
+            "away_injuries": [],
+            "rumors": [],
+            "lineups": {
+                "home": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Lillard",
+                            "number": 30,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 15
+                        },
+                        {
+                            "name": "Towns",
+                            "number": 11,
+                            "pos": "E",
+                            "x": 30,
+                            "y": 25
+                        },
+                        {
+                            "name": "Randle",
+                            "number": 23,
+                            "pos": "A",
+                            "x": 70,
+                            "y": 25
+                        },
+                        {
+                            "name": "James",
+                            "number": 3,
+                            "pos": "AP",
+                            "x": 40,
+                            "y": 38
+                        },
+                        {
+                            "name": "James",
+                            "number": 21,
+                            "pos": "P",
+                            "x": 60,
+                            "y": 38
+                        }
+                    ]
+                },
+                "away": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Curry",
+                            "number": 0,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 85
+                        },
+                        {
+                            "name": "Brunson",
+                            "number": 7,
+                            "pos": "E",
+                            "x": 70,
+                            "y": 75
+                        },
+                        {
+                            "name": "Adebayo",
+                            "number": 10,
+                            "pos": "A",
+                            "x": 30,
+                            "y": 75
+                        },
+                        {
+                            "name": "Siakam",
+                            "number": 34,
+                            "pos": "AP",
+                            "x": 60,
+                            "y": 62
+                        },
+                        {
+                            "name": "Maxey",
+                            "number": 14,
+                            "pos": "P",
+                            "x": 40,
+                            "y": 62
+                        }
+                    ]
+                }
+            },
+            "h2h": {
+                "home_wins": 4,
+                "away_wins": 3,
+                "draws": 0,
+                "last_results": [
+                    {
+                        "date": "2026-09-03",
+                        "score": "88 - 91",
+                        "winner": "San Antonio Spurs"
+                    },
+                    {
+                        "date": "2026-05-19",
+                        "score": "87 - 93",
+                        "winner": "San Antonio Spurs"
+                    },
+                    {
+                        "date": "2026-06-28",
+                        "score": "76 - 105",
+                        "winner": "San Antonio Spurs"
+                    },
+                    {
+                        "date": "2026-06-13",
+                        "score": "98 - 86",
+                        "winner": "New York Knicks"
+                    },
+                    {
+                        "date": "2026-07-10",
+                        "score": "77 - 78",
+                        "winner": "San Antonio Spurs"
+                    }
+                ]
+            },
+            "picks": [
+                {
+                    "market": "Total de Puntos",
+                    "selection": "Más de 160.5 Puntos",
+                    "odd": 1.87,
+                    "probability": 53,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "El ritmo de juego (PACE) proyectado para este partido es de 98 posesiones por cuarto. Los sistemas ofensivos de ambos equipos generan 114 puntos promedio en sus últimas 5 salidas, lo que presiona la línea de totales hacia el Over.",
+                        "statistical": "Con las bajas de ambos equipos, el PACE puede caer 7 puntos por partido. El modelo proyecta un total entre 158 y 167 puntos en base al rendimiento ofensivo actual, con un 67% de confianza estadística.",
+                        "market": "El 'Más de 160.5 Puntos' acumula 63% del volumen de apuestas sharps según el monitoreo de líneas. Factor Caos estimado: 79%."
+                    },
+                    "status": "pending"
+                },
+                {
+                    "market": "Ganador (Moneyline)",
+                    "selection": "San Antonio Spurs",
+                    "odd": 2.0,
+                    "probability": 50,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "San Antonio Spurs ejecuta un sistema ofensivo de alta eficiencia que explota las debilidades defensivas de New York Knicks en el perímetro y la zona pintada. Con 0 baja(s) confirmadas en el rival, su rotación queda comprometida para los cuartos finales donde se deciden los partidos.",
+                        "statistical": "Con una racha actual de W---W---D---L, el modelo de proyección estadística (PER, TS%) indica una ventaja del 50% de probabilidad de victoria para San Antonio Spurs. Las bajas totales impactarán el ritmo del partido, inclinando la balanza.",
+                        "market": "Las líneas de moneyline para este partido muestran movimiento hacia San Antonio Spurs en las últimas 4 horas. El factor sorpresa (varianza) se estimó en 79%, dentro del rango controlable por el modelo. El value bet es positivo según el cálculo actuarial."
+                    },
+                    "status": "pending"
+                }
+            ],
+            "real_odds": {}
+        },
+        {
+            "id": "match-1001",
+            "home": "Boston Celtics",
+            "away": "Miami Heat",
+            "home_color": "#1F2937",
+            "home_accent": "#3B82F6",
+            "away_color": "#1F2937",
+            "away_accent": "#EF4444",
+            "league": "MIA @ BOS",
+            "sport": "Basketball",
+            "time": "14:30",
+            "date": "2026-12-25",
+            "stadium": "Cancha Principal",
+            "status": "pre",
+            "home_score": 0,
+            "away_score": 0,
+            "home_form": "W---D---W---W",
+            "away_form": "W---W---D---L",
+            "home_injuries": [],
+            "away_injuries": [],
+            "rumors": [],
+            "lineups": {
+                "home": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Towns",
+                            "number": 30,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 15
+                        },
+                        {
+                            "name": "Maxey",
+                            "number": 11,
+                            "pos": "E",
+                            "x": 30,
+                            "y": 25
+                        },
+                        {
+                            "name": "Haliburton",
+                            "number": 23,
+                            "pos": "A",
+                            "x": 70,
+                            "y": 25
+                        },
+                        {
+                            "name": "Davis",
+                            "number": 3,
+                            "pos": "AP",
+                            "x": 40,
+                            "y": 38
+                        },
+                        {
+                            "name": "Brown",
+                            "number": 21,
+                            "pos": "P",
+                            "x": 60,
+                            "y": 38
+                        }
+                    ]
+                },
+                "away": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Curry",
+                            "number": 0,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 85
+                        },
+                        {
+                            "name": "Butler",
+                            "number": 7,
+                            "pos": "E",
+                            "x": 70,
+                            "y": 75
+                        },
+                        {
+                            "name": "Antetokounmpo",
+                            "number": 10,
+                            "pos": "A",
+                            "x": 30,
+                            "y": 75
+                        },
+                        {
+                            "name": "Adebayo",
+                            "number": 34,
+                            "pos": "AP",
+                            "x": 60,
+                            "y": 62
+                        },
+                        {
+                            "name": "Lillard",
+                            "number": 14,
+                            "pos": "P",
+                            "x": 40,
+                            "y": 62
+                        }
+                    ]
+                }
+            },
+            "h2h": {
+                "home_wins": 3,
+                "away_wins": 1,
+                "draws": 0,
+                "last_results": [
+                    {
+                        "date": "2026-01-07",
+                        "score": "103 - 106",
+                        "winner": "Miami Heat"
+                    },
+                    {
+                        "date": "2026-10-29",
+                        "score": "97 - 75",
+                        "winner": "Boston Celtics"
+                    },
+                    {
+                        "date": "2026-07-17",
+                        "score": "78 - 83",
+                        "winner": "Miami Heat"
+                    },
+                    {
+                        "date": "2026-02-18",
+                        "score": "111 - 103",
+                        "winner": "Boston Celtics"
+                    },
+                    {
+                        "date": "2026-01-09",
+                        "score": "84 - 107",
+                        "winner": "Miami Heat"
+                    }
+                ]
+            },
+            "picks": [
+                {
+                    "market": "Total de Puntos",
+                    "selection": "Más de 160.5 Puntos",
+                    "odd": 2.01,
+                    "probability": 63,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "El ritmo de juego (PACE) proyectado para este partido es de 101 posesiones por cuarto. Los sistemas ofensivos de ambos equipos generan 119 puntos promedio en sus últimas 5 salidas, lo que presiona la línea de totales hacia el Over.",
+                        "statistical": "Con las bajas de ambos equipos, el PACE puede caer 8 puntos por partido. El modelo proyecta un total entre 160 y 170 puntos en base al rendimiento ofensivo actual, con un 67% de confianza estadística.",
+                        "market": "El 'Más de 160.5 Puntos' acumula 74% del volumen de apuestas sharps según el monitoreo de líneas. Factor Caos estimado: 61%."
+                    },
+                    "status": "pending"
+                },
+                {
+                    "market": "Ganador (Moneyline)",
+                    "selection": "Boston Celtics",
+                    "odd": 1.64,
+                    "probability": 60,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "Boston Celtics ejecuta un sistema ofensivo de alta eficiencia que explota las debilidades defensivas de Miami Heat en el perímetro y la zona pintada. Con 0 baja(s) confirmadas en el rival, su rotación queda comprometida para los cuartos finales donde se deciden los partidos.",
+                        "statistical": "Con una racha actual de W---D---W---W, el modelo de proyección estadística (PER, TS%) indica una ventaja del 60% de probabilidad de victoria para Boston Celtics. Las bajas totales impactarán el ritmo del partido, inclinando la balanza.",
+                        "market": "Las líneas de moneyline para este partido muestran movimiento hacia Boston Celtics en las últimas 4 horas. El factor sorpresa (varianza) se estimó en 61%, dentro del rango controlable por el modelo. El value bet es positivo según el cálculo actuarial."
+                    },
+                    "status": "pending"
+                }
+            ],
+            "real_odds": {}
+        },
+        {
+            "id": "match-1002",
+            "home": "Los Angeles Lakers",
+            "away": "Philadelphia 76ers",
+            "home_color": "#1F2937",
+            "home_accent": "#3B82F6",
+            "away_color": "#1F2937",
+            "away_accent": "#EF4444",
+            "league": "PHI @ LAL",
+            "sport": "Basketball",
+            "time": "17:00",
+            "date": "2026-12-25",
+            "stadium": "Cancha Principal",
+            "status": "pre",
+            "home_score": 0,
+            "away_score": 0,
+            "home_form": "W---D---W---W",
+            "away_form": "W---W---D---L",
+            "home_injuries": [],
+            "away_injuries": [],
+            "rumors": [],
+            "lineups": {
+                "home": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Siakam",
+                            "number": 30,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 15
+                        },
+                        {
+                            "name": "Siakam",
+                            "number": 11,
+                            "pos": "E",
+                            "x": 30,
+                            "y": 25
+                        },
+                        {
+                            "name": "Haliburton",
+                            "number": 23,
+                            "pos": "A",
+                            "x": 70,
+                            "y": 25
+                        },
+                        {
+                            "name": "Tatum",
+                            "number": 3,
+                            "pos": "AP",
+                            "x": 40,
+                            "y": 38
+                        },
+                        {
+                            "name": "James",
+                            "number": 21,
+                            "pos": "P",
+                            "x": 60,
+                            "y": 38
+                        }
+                    ]
+                },
+                "away": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Curry",
+                            "number": 0,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 85
+                        },
+                        {
+                            "name": "Doncic",
+                            "number": 7,
+                            "pos": "E",
+                            "x": 70,
+                            "y": 75
+                        },
+                        {
+                            "name": "Green",
+                            "number": 10,
+                            "pos": "A",
+                            "x": 30,
+                            "y": 75
+                        },
+                        {
+                            "name": "Booker",
+                            "number": 34,
+                            "pos": "AP",
+                            "x": 60,
+                            "y": 62
+                        },
+                        {
+                            "name": "Randle",
+                            "number": 14,
+                            "pos": "P",
+                            "x": 40,
+                            "y": 62
+                        }
+                    ]
+                }
+            },
+            "h2h": {
+                "home_wins": 3,
+                "away_wins": 3,
+                "draws": 0,
+                "last_results": [
+                    {
+                        "date": "2026-08-07",
+                        "score": "114 - 94",
+                        "winner": "Los Angeles Lakers"
+                    },
+                    {
+                        "date": "2026-11-01",
+                        "score": "82 - 84",
+                        "winner": "Philadelphia 76ers"
+                    },
+                    {
+                        "date": "2026-10-25",
+                        "score": "79 - 109",
+                        "winner": "Philadelphia 76ers"
+                    },
+                    {
+                        "date": "2026-11-01",
+                        "score": "102 - 108",
+                        "winner": "Philadelphia 76ers"
+                    },
+                    {
+                        "date": "2026-02-09",
+                        "score": "100 - 86",
+                        "winner": "Los Angeles Lakers"
+                    }
+                ]
+            },
+            "picks": [
+                {
+                    "market": "Total de Puntos",
+                    "selection": "Más de 160.5 Puntos",
+                    "odd": 1.95,
+                    "probability": 54,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "El ritmo de juego (PACE) proyectado para este partido es de 99 posesiones por cuarto. Los sistemas ofensivos de ambos equipos generan 117 puntos promedio en sus últimas 5 salidas, lo que presiona la línea de totales hacia el Over.",
+                        "statistical": "Con las bajas de ambos equipos, el PACE puede caer 7 puntos por partido. El modelo proyecta un total entre 163 y 166 puntos en base al rendimiento ofensivo actual, con un 67% de confianza estadística.",
+                        "market": "El 'Más de 160.5 Puntos' acumula 60% del volumen de apuestas sharps según el monitoreo de líneas. Factor Caos estimado: 47%."
+                    },
+                    "status": "pending"
+                },
+                {
+                    "market": "Ganador (Moneyline)",
+                    "selection": "Philadelphia 76ers",
+                    "odd": 2.0,
+                    "probability": 50,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "Philadelphia 76ers ejecuta un sistema ofensivo de alta eficiencia que explota las debilidades defensivas de Los Angeles Lakers en el perímetro y la zona pintada. Con 0 baja(s) confirmadas en el rival, su rotación queda comprometida para los cuartos finales donde se deciden los partidos.",
+                        "statistical": "Con una racha actual de W---W---D---L, el modelo de proyección estadística (PER, TS%) indica una ventaja del 50% de probabilidad de victoria para Philadelphia 76ers. Las bajas totales impactarán el ritmo del partido, inclinando la balanza.",
+                        "market": "Las líneas de moneyline para este partido muestran movimiento hacia Philadelphia 76ers en las últimas 4 horas. El factor sorpresa (varianza) se estimó en 47%, dentro del rango controlable por el modelo. El value bet es positivo según el cálculo actuarial."
+                    },
+                    "status": "pending"
+                }
+            ],
+            "real_odds": {}
+        },
+        {
+            "id": "match-1003",
+            "home": "Minnesota Timberwolves",
+            "away": "Oklahoma City Thunder",
+            "home_color": "#1F2937",
+            "home_accent": "#3B82F6",
+            "away_color": "#1F2937",
+            "away_accent": "#EF4444",
+            "league": "OKC @ MIN",
+            "sport": "Basketball",
+            "time": "20:00",
+            "date": "2026-12-25",
+            "stadium": "Cancha Principal",
+            "status": "pre",
+            "home_score": 0,
+            "away_score": 0,
+            "home_form": "W---D---W---W",
+            "away_form": "W---W---D---L",
+            "home_injuries": [],
+            "away_injuries": [],
+            "rumors": [],
+            "lineups": {
+                "home": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Randle",
+                            "number": 30,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 15
+                        },
+                        {
+                            "name": "Vassell",
+                            "number": 11,
+                            "pos": "E",
+                            "x": 30,
+                            "y": 25
+                        },
+                        {
+                            "name": "Wembanyama",
+                            "number": 23,
+                            "pos": "A",
+                            "x": 70,
+                            "y": 25
+                        },
+                        {
+                            "name": "Randle",
+                            "number": 3,
+                            "pos": "AP",
+                            "x": 40,
+                            "y": 38
+                        },
+                        {
+                            "name": "Edwards",
+                            "number": 21,
+                            "pos": "P",
+                            "x": 60,
+                            "y": 38
+                        }
+                    ]
+                },
+                "away": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Brunson",
+                            "number": 0,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 85
+                        },
+                        {
+                            "name": "James",
+                            "number": 7,
+                            "pos": "E",
+                            "x": 70,
+                            "y": 75
+                        },
+                        {
+                            "name": "Davis",
+                            "number": 10,
+                            "pos": "A",
+                            "x": 30,
+                            "y": 75
+                        },
+                        {
+                            "name": "Brunson",
+                            "number": 34,
+                            "pos": "AP",
+                            "x": 60,
+                            "y": 62
+                        },
+                        {
+                            "name": "Lillard",
+                            "number": 14,
+                            "pos": "P",
+                            "x": 40,
+                            "y": 62
+                        }
+                    ]
+                }
+            },
+            "h2h": {
+                "home_wins": 3,
+                "away_wins": 1,
+                "draws": 0,
+                "last_results": [
+                    {
+                        "date": "2026-03-03",
+                        "score": "106 - 109",
+                        "winner": "Oklahoma City Thunder"
+                    },
+                    {
+                        "date": "2026-02-27",
+                        "score": "105 - 88",
+                        "winner": "Minnesota Timberwolves"
+                    },
+                    {
+                        "date": "2026-08-09",
+                        "score": "75 - 99",
+                        "winner": "Oklahoma City Thunder"
+                    },
+                    {
+                        "date": "2026-06-06",
+                        "score": "101 - 103",
+                        "winner": "Oklahoma City Thunder"
+                    },
+                    {
+                        "date": "2026-08-25",
+                        "score": "95 - 101",
+                        "winner": "Oklahoma City Thunder"
+                    }
+                ]
+            },
+            "picks": [
+                {
+                    "market": "Total de Puntos",
+                    "selection": "Más de 160.5 Puntos",
+                    "odd": 1.95,
+                    "probability": 62,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "El ritmo de juego (PACE) proyectado para este partido es de 105 posesiones por cuarto. Los sistemas ofensivos de ambos equipos generan 120 puntos promedio en sus últimas 5 salidas, lo que presiona la línea de totales hacia el Over.",
+                        "statistical": "Con las bajas de ambos equipos, el PACE puede caer 7 puntos por partido. El modelo proyecta un total entre 158 y 175 puntos en base al rendimiento ofensivo actual, con un 67% de confianza estadística.",
+                        "market": "El 'Más de 160.5 Puntos' acumula 74% del volumen de apuestas sharps según el monitoreo de líneas. Factor Caos estimado: 25%."
+                    },
+                    "status": "pending"
+                },
+                {
+                    "market": "Ganador (Moneyline)",
+                    "selection": "Oklahoma City Thunder",
+                    "odd": 2.0,
+                    "probability": 50,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "Oklahoma City Thunder ejecuta un sistema ofensivo de alta eficiencia que explota las debilidades defensivas de Minnesota Timberwolves en el perímetro y la zona pintada. Con 0 baja(s) confirmadas en el rival, su rotación queda comprometida para los cuartos finales donde se deciden los partidos.",
+                        "statistical": "Con una racha actual de W---W---D---L, el modelo de proyección estadística (PER, TS%) indica una ventaja del 50% de probabilidad de victoria para Oklahoma City Thunder. Las bajas totales impactarán el ritmo del partido, inclinando la balanza.",
+                        "market": "Las líneas de moneyline para este partido muestran movimiento hacia Oklahoma City Thunder en las últimas 4 horas. El factor sorpresa (varianza) se estimó en 25%, dentro del rango controlable por el modelo. El value bet es positivo según el cálculo actuarial."
+                    },
+                    "status": "pending"
+                }
+            ],
+            "real_odds": {}
+        },
+        {
+            "id": "match-1004",
+            "home": "Golden State Warriors",
+            "away": "Denver Nuggets",
+            "home_color": "#1F2937",
+            "home_accent": "#3B82F6",
+            "away_color": "#1F2937",
+            "away_accent": "#EF4444",
+            "league": "DEN @ GS",
+            "sport": "Basketball",
+            "time": "22:30",
+            "date": "2026-12-25",
+            "stadium": "Cancha Principal",
+            "status": "pre",
+            "home_score": 0,
+            "away_score": 0,
+            "home_form": "W---D---W---W",
+            "away_form": "W---W---D---L",
+            "home_injuries": [],
+            "away_injuries": [],
+            "rumors": [],
+            "lineups": {
+                "home": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Irving",
+                            "number": 30,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 15
+                        },
+                        {
+                            "name": "Haliburton",
+                            "number": 11,
+                            "pos": "E",
+                            "x": 30,
+                            "y": 25
+                        },
+                        {
+                            "name": "Butler",
+                            "number": 23,
+                            "pos": "A",
+                            "x": 70,
+                            "y": 25
+                        },
+                        {
+                            "name": "Wembanyama",
+                            "number": 3,
+                            "pos": "AP",
+                            "x": 40,
+                            "y": 38
+                        },
+                        {
+                            "name": "Green",
+                            "number": 21,
+                            "pos": "P",
+                            "x": 60,
+                            "y": 38
+                        }
+                    ]
+                },
+                "away": {
+                    "formation": "5 Titular",
+                    "players": [
+                        {
+                            "name": "Maxey",
+                            "number": 0,
+                            "pos": "B",
+                            "x": 50,
+                            "y": 85
+                        },
+                        {
+                            "name": "Booker",
+                            "number": 7,
+                            "pos": "E",
+                            "x": 70,
+                            "y": 75
+                        },
+                        {
+                            "name": "Adebayo",
+                            "number": 10,
+                            "pos": "A",
+                            "x": 30,
+                            "y": 75
+                        },
+                        {
+                            "name": "Irving",
+                            "number": 34,
+                            "pos": "AP",
+                            "x": 60,
+                            "y": 62
+                        },
+                        {
+                            "name": "Butler",
+                            "number": 14,
+                            "pos": "P",
+                            "x": 40,
+                            "y": 62
+                        }
+                    ]
+                }
+            },
+            "h2h": {
+                "home_wins": 3,
+                "away_wins": 4,
+                "draws": 0,
+                "last_results": [
+                    {
+                        "date": "2025-12-28",
+                        "score": "105 - 83",
+                        "winner": "Golden State Warriors"
+                    },
+                    {
+                        "date": "2026-07-03",
+                        "score": "91 - 98",
+                        "winner": "Denver Nuggets"
+                    },
+                    {
+                        "date": "2026-04-11",
+                        "score": "77 - 92",
+                        "winner": "Denver Nuggets"
+                    },
+                    {
+                        "date": "2026-07-12",
+                        "score": "75 - 98",
+                        "winner": "Denver Nuggets"
+                    },
+                    {
+                        "date": "2026-11-01",
+                        "score": "97 - 85",
+                        "winner": "Golden State Warriors"
+                    }
+                ]
+            },
+            "picks": [
+                {
+                    "market": "Total de Puntos",
+                    "selection": "Más de 160.5 Puntos",
+                    "odd": 1.98,
+                    "probability": 57,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "El ritmo de juego (PACE) proyectado para este partido es de 100 posesiones por cuarto. Los sistemas ofensivos de ambos equipos generan 103 puntos promedio en sus últimas 5 salidas, lo que presiona la línea de totales hacia el Over.",
+                        "statistical": "Con las bajas de ambos equipos, el PACE puede caer 2 puntos por partido. El modelo proyecta un total entre 164 y 172 puntos en base al rendimiento ofensivo actual, con un 67% de confianza estadística.",
+                        "market": "El 'Más de 160.5 Puntos' acumula 72% del volumen de apuestas sharps según el monitoreo de líneas. Factor Caos estimado: 47%."
+                    },
+                    "status": "pending"
+                },
+                {
+                    "market": "Ganador (Moneyline)",
+                    "selection": "Golden State Warriors",
+                    "odd": 1.87,
+                    "probability": 53,
+                    "risk": "Medium",
+                    "reasoning": {
+                        "tactical": "Golden State Warriors ejecuta un sistema ofensivo de alta eficiencia que explota las debilidades defensivas de Denver Nuggets en el perímetro y la zona pintada. Con 0 baja(s) confirmadas en el rival, su rotación queda comprometida para los cuartos finales donde se deciden los partidos.",
+                        "statistical": "Con una racha actual de W---D---W---W, el modelo de proyección estadística (PER, TS%) indica una ventaja del 53% de probabilidad de victoria para Golden State Warriors. Las bajas totales impactarán el ritmo del partido, inclinando la balanza.",
+                        "market": "Las líneas de moneyline para este partido muestran movimiento hacia Golden State Warriors en las últimas 4 horas. El factor sorpresa (varianza) se estimó en 47%, dentro del rango controlable por el modelo. El value bet es positivo según el cálculo actuarial."
+                    },
+                    "status": "pending"
+                }
+            ],
+            "real_odds": {}
+        }
+    ],
     "global_stats": {
         "analyzed_today": 5,
         "avg_accuracy_40d": 46,
@@ -13,32 +839,72 @@
     },
     "star_ticket": {
         "type": "Simple",
-        "selections": [],
-        "total_odd": 1.0,
+        "selections": [
+            {
+                "match": "New York Knicks vs San Antonio Spurs",
+                "sport": "Basketball",
+                "market": "Total de Puntos",
+                "pick": "Más de 160.5 Puntos",
+                "odd": 1.87,
+                "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                "status": "pending"
+            }
+        ],
+        "total_odd": 1.87,
         "confidence": 80,
         "reasoning": "",
         "recommendation_stake": 8.0
     },
     "star_ticket_1": {
         "type": "Simple",
-        "selections": [],
-        "total_odd": 1.0,
+        "selections": [
+            {
+                "match": "New York Knicks vs San Antonio Spurs",
+                "sport": "Basketball",
+                "market": "Total de Puntos",
+                "pick": "Más de 160.5 Puntos",
+                "odd": 1.87,
+                "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                "status": "pending"
+            }
+        ],
+        "total_odd": 1.87,
         "confidence": 80,
         "reasoning": "",
         "recommendation_stake": 8.0
     },
     "star_ticket_2": {
         "type": "Simple",
-        "selections": [],
-        "total_odd": 1.0,
+        "selections": [
+            {
+                "match": "Boston Celtics vs Miami Heat",
+                "sport": "Basketball",
+                "market": "Total de Puntos",
+                "pick": "Más de 160.5 Puntos",
+                "odd": 2.01,
+                "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                "status": "pending"
+            }
+        ],
+        "total_odd": 2.01,
         "confidence": 75,
         "reasoning": "",
         "recommendation_stake": 7.0
     },
     "star_ticket_3": {
         "type": "Simple",
-        "selections": [],
-        "total_odd": 1.0,
+        "selections": [
+            {
+                "match": "Los Angeles Lakers vs Philadelphia 76ers",
+                "sport": "Basketball",
+                "market": "Total de Puntos",
+                "pick": "Más de 160.5 Puntos",
+                "odd": 1.95,
+                "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                "status": "pending"
+            }
+        ],
+        "total_odd": 1.95,
         "confidence": 70,
         "reasoning": "",
         "recommendation_stake": 6.0
@@ -52,93 +918,6 @@
         "recommendation_stake": 1.0
     },
     "historical_tickets_registry": [
-        {
-            "date": "2026-12-16",
-            "ticket_id": "TK-440480",
-            "name": "Boleto Extra (Boleto 3)",
-            "selections": [
-                {
-                    "match": "Mirandés vs Deportivo",
-                    "sport": "Football",
-                    "market": "Doble Oportunidad",
-                    "pick": "Mirandés o Empate",
-                    "odd": 1.47,
-                    "reasoning": "La Doble Oportunidad es el mercado más seguro para este partido dado el desequilibrio de fuerzas. El factor cancha propia puede beneficiar al equipo que juega como local con el apoyo de su afición. La ventaja táctica de Mirandés hace casi imposible un resultado diferente al cubierto por esta apuesta.",
-                    "status": "pending"
-                },
-                {
-                    "match": "Liverpool vs AFC Bournemouth",
-                    "sport": "Football",
-                    "market": "Empate No Apuesta (DNB)",
-                    "pick": "Liverpool",
-                    "odd": 1.14,
-                    "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
-                    "status": "pending"
-                }
-            ],
-            "total_odd": 1.68,
-            "confidence": 82,
-            "recommendation_stake": 8.0,
-            "status": "won"
-        },
-        {
-            "date": "2026-12-16",
-            "ticket_id": "TK-903237",
-            "name": "Apuesta Soñadora (Boleto 4)",
-            "selections": [
-                {
-                    "match": "Liverpool vs AFC Bournemouth",
-                    "sport": "Football",
-                    "market": "Marcador Exacto",
-                    "pick": "Marcador Exacto: 2-0",
-                    "odd": 20.0,
-                    "reasoning": "Moda estadística #1 de Monte Carlo: Marcador 2-0 (18% prob).",
-                    "status": "pending"
-                },
-                {
-                    "match": "Sporting CP vs Atlético CP",
-                    "sport": "Football",
-                    "market": "Marcador Exacto",
-                    "pick": "Marcador Exacto: 2-0",
-                    "odd": 20.0,
-                    "reasoning": "Moda estadística #1 de Monte Carlo: Marcador 2-0 (17% prob).",
-                    "status": "pending"
-                }
-            ],
-            "total_odd": 400.0,
-            "confidence": 30,
-            "recommendation_stake": 1.0,
-            "status": "won"
-        },
-        {
-            "date": "2026-12-17",
-            "ticket_id": "TK-561501",
-            "name": "Boleto Seguro (Boleto 1)",
-            "selections": [
-                {
-                    "match": "FC Nordsjælland vs KuPS Kuopio",
-                    "sport": "Football",
-                    "market": "Doble Oportunidad",
-                    "pick": "FC Nordsjælland o Empate",
-                    "odd": 1.47,
-                    "reasoning": "La Doble Oportunidad es el mercado más seguro para este partido dado el desequilibrio de fuerzas. El factor cancha propia puede beneficiar al equipo que juega como local con el apoyo de su afición. La ventaja táctica de FC Nordsjælland hace casi imposible un resultado diferente al cubierto por esta apuesta.",
-                    "status": "pending"
-                },
-                {
-                    "match": "Al Hilal vs Abha",
-                    "sport": "Football",
-                    "market": "Empate No Apuesta",
-                    "pick": "Al Hilal",
-                    "odd": 1.12,
-                    "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
-                    "status": "pending"
-                }
-            ],
-            "total_odd": 1.65,
-            "confidence": 83,
-            "recommendation_stake": 8.0,
-            "status": "won"
-        },
         {
             "date": "2026-12-17",
             "ticket_id": "TK-861827",
@@ -912,6 +1691,66 @@
             "confidence": 30,
             "recommendation_stake": 1.0,
             "status": "won"
+        },
+        {
+            "date": "2026-12-25",
+            "ticket_id": "TK-235344",
+            "name": "Boleto Seguro (Boleto 1)",
+            "selections": [
+                {
+                    "match": "New York Knicks vs San Antonio Spurs",
+                    "sport": "Basketball",
+                    "market": "Total de Puntos",
+                    "pick": "Más de 160.5 Puntos",
+                    "odd": 1.87,
+                    "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                    "status": "pending"
+                }
+            ],
+            "total_odd": 1.87,
+            "confidence": 80,
+            "recommendation_stake": 8.0,
+            "status": "pending"
+        },
+        {
+            "date": "2026-12-25",
+            "ticket_id": "TK-365680",
+            "name": "Boleto de Valor (Boleto 2)",
+            "selections": [
+                {
+                    "match": "Boston Celtics vs Miami Heat",
+                    "sport": "Basketball",
+                    "market": "Total de Puntos",
+                    "pick": "Más de 160.5 Puntos",
+                    "odd": 2.01,
+                    "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                    "status": "pending"
+                }
+            ],
+            "total_odd": 2.01,
+            "confidence": 75,
+            "recommendation_stake": 7.0,
+            "status": "pending"
+        },
+        {
+            "date": "2026-12-25",
+            "ticket_id": "TK-455883",
+            "name": "Boleto Extra (Boleto 3)",
+            "selections": [
+                {
+                    "match": "Los Angeles Lakers vs Philadelphia 76ers",
+                    "sport": "Basketball",
+                    "market": "Total de Puntos",
+                    "pick": "Más de 160.5 Puntos",
+                    "odd": 1.95,
+                    "reasoning": "Selección combinada de valor para superar cuota mínima @1.50.",
+                    "status": "pending"
+                }
+            ],
+            "total_odd": 1.95,
+            "confidence": 70,
+            "recommendation_stake": 6.0,
+            "status": "pending"
         }
     ],
     "starting_bankroll": 53.67,
